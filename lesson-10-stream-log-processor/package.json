@@ -1,0 +1,19 @@
+{
+  "name": "stream-log-processor",
+  "version": "1.0.0",
+  "description": "A Node.js stream-based log filtering project",
+  "main": "src/processor.js",
+  "scripts": {
+    "start": "node src/processor.js",
+    "filter": "node src/processor.js"
+  },
+  "keywords": [
+    "nodejs",
+    "streams",
+    "transform",
+    "pipeline",
+    "backpressure",
+    "logs"
+  ],
+  "license": "MIT"
+}
