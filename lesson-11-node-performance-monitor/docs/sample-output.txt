@@ -1,0 +1,31 @@
+Node.js Performance & Memory Monitor
+Monitoring memory every 5 seconds. Press Ctrl+C to stop.
+
+--- Initial memory ---
+{
+  rss: '...',
+  heapUsed: '...',
+  heapTotal: '...',
+  external: '...',
+  arrayBuffers: '...'
+}
+
+Loop result: 1249999975000000
+Loop execution time: (varies) ms
+
+Creating a large array...
+
+--- After creating large array ---
+(memory values increase; exact values vary by machine)
+
+Releasing the large array reference...
+
+--- Immediately after removing reference ---
+(memory may not decrease immediately)
+
+Manual GC is available; requesting garbage collection...
+
+--- After requesting GC ---
+(heap usage may decrease; exact values vary)
+
+Monitoring finished.

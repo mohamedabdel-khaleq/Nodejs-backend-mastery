@@ -1,0 +1,18 @@
+{
+  "name": "node-performance-monitor",
+  "version": "1.0.0",
+  "description": "Lesson 15 Node.js performance and memory usage demonstration",
+  "main": "src/performance-monitor.js",
+  "scripts": {
+    "start": "node src/performance-monitor.js",
+    "start:gc": "node --expose-gc src/performance-monitor.js"
+  },
+  "keywords": [
+    "nodejs",
+    "performance",
+    "memory",
+    "garbage-collection",
+    "profiling"
+  ],
+  "license": "MIT"
+}
