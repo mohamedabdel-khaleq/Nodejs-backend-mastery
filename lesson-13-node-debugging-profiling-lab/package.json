@@ -1,0 +1,13 @@
+{
+  "name": "node-debugging-profiling-lab",
+  "version": "1.0.0",
+  "description": "A practical Node.js lab for debugging, CPU profiling, and memory leak detection.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "debug": "node --inspect-brk src/app.js",
+    "profile": "node --prof src/app.js",
+    "memory": "node src/memory-leak-demo.js"
+  },
+  "license": "MIT"
+}
