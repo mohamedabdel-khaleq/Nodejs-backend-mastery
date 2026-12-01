@@ -1,0 +1,18 @@
+Primary started. PID: 12345
+CPU cores detected: 8
+Worker online. PID: 12346
+Worker online. PID: 12347
+Worker 12346 listening on port 3000
+Worker 12347 listening on port 3000
+
+GET /worker:
+{
+  "workerPid": 12346,
+  "workerStartedAt": "2026-01-01T12:00:00.000Z",
+  "uptimeSeconds": 15
+}
+
+GET /crash (demo):
+Worker 12346 exited (code: 1, signal: none).
+Starting a replacement worker...
+Worker online. PID: 12350

@@ -1,0 +1,17 @@
+{
+  "name": "node-cluster-scaling-demo",
+  "version": "1.0.0",
+  "description": "Node.js Cluster module demo for multi-process HTTP scaling",
+  "main": "src/cluster-server.js",
+  "scripts": {
+    "start": "node src/cluster-server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "cluster",
+    "scaling",
+    "multiprocess",
+    "http"
+  ],
+  "license": "MIT"
+}
