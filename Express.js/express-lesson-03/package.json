@@ -1,0 +1,17 @@
+{
+  "name": "express-lesson-03-project-structure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express lesson 3 - project setup and folder structure",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
